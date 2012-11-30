@@ -1,6 +1,6 @@
 Welcome to the Whatsnexx wiki!
 
-[[TicketBus]]
+* [[TicketBus]]
 Send Event Examples:
 ----------
 [PHP](https://github.com/paulsmelser/PHP-Send-Event)  
