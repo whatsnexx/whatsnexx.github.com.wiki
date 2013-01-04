@@ -8,3 +8,5 @@
 ## Table of Contents
 * [[1. Getting Started]]
 * [[2. Development Platforms]]
+* [[3. Security and the API]]
+* [[4. Request Format]]
