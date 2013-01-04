@@ -6,4 +6,5 @@
 
 
 ## Table of Contents
-* [[1.1 Getting Started]]
+* [[1. Getting Started]]
+* [[2. Development Platforms]]
