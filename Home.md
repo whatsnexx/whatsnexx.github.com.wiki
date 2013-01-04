@@ -7,7 +7,7 @@
 
 ## Table of Contents
 * [[1. Getting Started]]
- * [1.1 Introducing the API](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#1.1 Introducing the API)
+ * [1.1 Introducing the API](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#1.1-Introducing-the-API)
  * [1.2 Encoding](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#1.2Encoding)
  * [1.3 User Authentication](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#1.3 User Authentication)
  * [1.4 Data Types](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#1.4 Data Types)
