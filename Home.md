@@ -12,8 +12,8 @@
  * [2.2 REST Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-rest)
 * [[3. Security and the API]]
 * [[4. Request Format]]
- * [SOAP](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-soap)
- * [REST](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-rest)
+ * [4.1 SOAP](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-4.1)
+ * [4.2 REST](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-4.2)
 * [[5. Response Format]]
 * [[6. API Kits]] (Contact Whatsnexx team.)
 * [[7. Ticket Bus Introduction]]
