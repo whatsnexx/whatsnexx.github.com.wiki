@@ -15,3 +15,10 @@
  * [SOAP](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-soap)
  * [REST](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-rest)
 * [[5. Response Format]]
+* [[6. ]]
+* [[7. Ticket Bus API]]
+ * [7.1 Subject Type](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.1)
+ * [7.2 Add Subject](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.2)
+ * [7.3 Remove Subject](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.3)
+ * [7.4 Send Event](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.4)
+ * [7.5 Broadcast Event](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.5)
