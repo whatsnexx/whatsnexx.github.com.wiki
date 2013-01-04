@@ -17,11 +17,11 @@
 * [[5. Response Format]]
 * [[6. API Kits]] (Contact Whatsnexx team.)
 * [[7. Ticket Bus Introduction]]
- * [7.1 Subject Type](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.1)
- * [7.2 Add Subject](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.2)
- * [7.3 Remove Subject](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.3)
- * [7.4 Send Event](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.4)
- * [7.5 Broadcast Event](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-API#wiki-7.5)
+ * [7.1 Subject Type](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-Introduction#wiki-7.1)
+ * [7.2 Add Subject](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-Introduction#wiki-7.2)
+ * [7.3 Remove Subject](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-Introduction#wiki-7.3)
+ * [7.4 Send Event](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-Introduction#wiki-7.4)
+ * [7.5 Broadcast Event](https://github.com/whatsnexx/Whatsnexx/wiki/7.-Ticket-Bus-Introduction#wiki-7.5)
 * [[8. Ticket Bus API]]
  * [8.1 Profile Management Methods](https://github.com/whatsnexx/Whatsnexx/wiki/8.-Ticket-Bus-API#wiki-8.1)
      * [8.1.1 AddSubject()](https://github.com/whatsnexx/Whatsnexx/wiki/8.-Ticket-Bus-API#wiki-8.1.1)
