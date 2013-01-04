@@ -1,7 +1,6 @@
 <br/>![Whatsnexx](http://whatsnexx.com/wp-content/themes/whatsnexx/img/logo.png)<br/>
 <font size="3"><i>whatsnexx API Documentation</i></font></div>
-
-## Table of Contents
+## <a name="contents"></a>
 * [[1. Getting Started]]
  * [1.1 Introducing the API](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-intro)
  * [1.2 Encoding](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-encoding)
