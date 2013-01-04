@@ -13,5 +13,7 @@
  * [1.4 Data Types](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-data-types)
  * [1.5 Error Handling](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-error-handling)
 * [[2. Development Platforms]]
+ * [2.1 SOAP Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-soap)
+ * [2.2 REST Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-rest)
 * [[3. Security and the API]]
 * [[4. Request Format]]
