@@ -6,7 +6,7 @@
 
 
 ## Pages
-* [[Getting Started]]
+* [[1.1 Getting Started]]
 * [[TicketBus]]
 
 ## Send Event Examples
