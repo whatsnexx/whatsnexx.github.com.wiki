@@ -5,5 +5,5 @@
 <br/><br/>
 
 
-## Pages
+## Table of Contents
 * [[1.1 Getting Started]]
