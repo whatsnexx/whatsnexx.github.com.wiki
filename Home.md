@@ -2,14 +2,14 @@
 <font size="3"><i>whatsnexx API Documentation</i></font></div>
 ## <a name="contents"></a>
 * [[1. Getting Started]]
- * [1.1 Introducing the API](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-intro)
- * [1.2 Encoding](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-encoding)
- * [1.3 User Authentication](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-user-auth)
- * [1.4 Data Types](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-data-types)
- * [1.5 Error Handling](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-error-handling)
+ * [1.1 Introducing the API](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-1.1)
+ * [1.2 Encoding](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-1.2)
+ * [1.3 User Authentication](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-user-1.3)
+ * [1.4 Data Types](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-1.4)
+ * [1.5 Error Handling](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-1.5)
 * [[2. Development Platforms]]
- * [2.1 SOAP Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-soap)
- * [2.2 REST Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-rest)
+ * [2.1 SOAP Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-2.1)
+ * [2.2 REST Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-2.2)
 * [[3. Security and the API]]
 * [[4. Request Format]]
  * [4.1 SOAP](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-4.1)
