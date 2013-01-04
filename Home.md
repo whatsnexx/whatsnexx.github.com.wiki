@@ -7,11 +7,11 @@
 
 ## Table of Contents
 * [[1. Getting Started]]
- * [1.1 Introducing the API](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#intro)
- * [1.2 Encoding](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#encoding)
- * [1.3 User Authentication](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#user-auth)
- * [1.4 Data Types](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#data-types)
- * [1.5 Error Handling](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#error-handling)
+ * [1.1 Introducing the API](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-intro)
+ * [1.2 Encoding](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-encoding)
+ * [1.3 User Authentication](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-user-auth)
+ * [1.4 Data Types](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-data-types)
+ * [1.5 Error Handling](https://github.com/whatsnexx/Whatsnexx/wiki/1.-Getting-Started#wiki-error-handling)
 * [[2. Development Platforms]]
 * [[3. Security and the API]]
 * [[4. Request Format]]
