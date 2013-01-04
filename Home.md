@@ -17,5 +17,5 @@
  * [2.2 REST Architecture](https://github.com/whatsnexx/Whatsnexx/wiki/2.-Development-Platforms#wiki-rest)
 * [[3. Security and the API]]
 * [[4. Request Format]]
- * [SOAP](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#soap)
- * [REST](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#rest)
+ * [SOAP](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-soap)
+ * [REST](https://github.com/whatsnexx/Whatsnexx/wiki/4.-Request-Format#wiki-rest)
