@@ -28,3 +28,4 @@
  * [[8.3 TicketBusClient.RemoveAllSubjects Method]]
  * [[8.4 TicketBusClient.SendEvent Method]]
  * [[8.5 TicketBusClient.BatchSendEvent Method]]
+ * [[8.6 TicketBusClient.BroadcastEvent Method]]
