@@ -31,6 +31,7 @@
      * [8.2.1 SendEvent()](https://github.com/whatsnexx/Whatsnexx/wiki/8.-Ticket-Bus-API#wiki-8.2.1)
      * [8.2.2 BatchSendEvent()](https://github.com/whatsnexx/Whatsnexx/wiki/8.-Ticket-Bus-API#wiki-8.2.2)
      * [8.2.3 BroadcastEvent()](https://github.com/whatsnexx/Whatsnexx/wiki/8.-Ticket-Bus-API#wiki-8.2.3)
-* [[7. TicketBusClient Class]]
- * [[7.1 TicketBusClient.AddSubject Method]]
- * [[7.2 TicketBusClient.RemoveSubject Method]]
+* [[8. TicketBusClient Class]]
+ * [[8.1 TicketBusClient.AddSubject Method]]
+ * [[8.2 TicketBusClient.RemoveSubject Method]]
+ * [[8.3 TicketBusClient.RemoveAllSubjects Method]]
