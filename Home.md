@@ -31,3 +31,4 @@
  * [[8.6 TicketBusClient.BroadcastEvent Method]]
 * [[9. TicketBusResponse Class]]
 * [[10. TicketBusSendEvent Class]]
+* [[11. TraceItem Class]]
