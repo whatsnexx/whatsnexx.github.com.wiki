@@ -33,3 +33,4 @@
      * [8.2.3 BroadcastEvent()](https://github.com/whatsnexx/Whatsnexx/wiki/8.-Ticket-Bus-API#wiki-8.2.3)
 * [[7. TicketBusClient Class]]
  * [[7.1 TicketBusClient.AddSubject Method]]
+ * [[7.2 TicketBusClient.RemoveSubject Method]]
