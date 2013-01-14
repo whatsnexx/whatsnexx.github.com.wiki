@@ -11,7 +11,7 @@
 ####Ecosystem
 ##<a name="s"></a>S
 ####Subject Type
-Defines that highest level information for a marketing campaign or collection of campaigns. The Subject Type and [Constellation][e] are used to define an individual campaign.
+Defines that highest level information for a marketing campaign or collection of campaigns. The Subject Type and [Ecosystem][e] are used to define an individual campaign.
 
 
 
