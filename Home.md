@@ -34,5 +34,5 @@
 * [11. TicketBusSendEvent Class](https://github.com/whatsnexx/whatsnexx.github.com/wiki/11.-TicketBusSendEvent-Class)
 * [12. TicketBusResponse Class](https://github.com/whatsnexx/whatsnexx.github.com/wiki/12.-TicketBusResponse-Class)
 * [13. TraceItem Class](https://github.com/whatsnexx/whatsnexx.github.com/wiki/13.-TraceItem-Class)
-* [14. Test Your Integration](https://github.com/whatsnexx/whatsnexx.github.com/wiki/9.-Test-Your-Integration)
+* [14. Test Your Integration](https://github.com/whatsnexx/whatsnexx.github.com/wiki/14.-Test-Your-Integration)
 * [Glossary](https://github.com/whatsnexx/whatsnexx.github.com/wiki/Glossary)
