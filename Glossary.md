@@ -13,7 +13,7 @@ Ecosystems are workflows created and modified in the __whatsnexx__ studio. An ec
 ##<a name="i"></a>I
 ##<a name="s"></a>S
 ####Subject
-The subject represents members of the target market. When an [event][e] is triggered, it is the subjects state that determines if the [event][e] is relavant to that subject.
+The subject represents members of the target market. When an [event][e] is triggered, it is the subjects state that determines if anything needs to occure with regard to that particular subject.
 ####Subject Type
 Defines that highest level information for a marketing campaign or collection of campaigns. The Subject Type and [Ecosystem][e] are used to define an individual campaign.
 ####Scenario
