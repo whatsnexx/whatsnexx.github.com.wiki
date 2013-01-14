@@ -8,6 +8,7 @@
 The execution of an activity in the marketing strategy. Actions use [infogates][i] to communicate with whatsnexx or an external system to execute the desided activity.
 ##<a name="c"></a>C
 ####Constellation
+The realization of a marketing strategy. Once an ecosystem is completed in the __whatsnexx__ studio it is published. The result is a constellation. Until a constellation is created no [subjects][s] can be added or [events][e] triggered for the strategy.
 ##<a name="e"></a>E 
 ####Ecosystem
 Ecosystems are workflows created and modified in the __whatsnexx__ studio. An ecosystem has one or more [scenarios][s] that represent the logic of a campaign. 
