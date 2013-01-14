@@ -4,7 +4,8 @@
 <font size="3"><i>Glossary of Terms</i></font>
 
 ##<a name="a"></a>A
-
+####Action
+The execution of an activity in the marketing strategy. Actions use [infogates][i] to communicate with whatsnexx or an external system to execute the desided activity.
 ##<a name="c"></a>C
 ####Constellation
 ##<a name="e"></a>E 
