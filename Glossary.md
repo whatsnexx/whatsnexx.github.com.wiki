@@ -10,15 +10,18 @@
 ##<a name="e"></a>E 
 ####Ecosystem
 Ecosystems are workflows created and modified in the __whatsnexx__ studio. An ecosystem has one or more [scenarios][s] that represent the logic of a campaign. 
+##<a name="i"></a>I
 ##<a name="s"></a>S
 ####Subject Type
 Defines that highest level information for a marketing campaign or collection of campaigns. The Subject Type and [Ecosystem][e] are used to define an individual campaign.
 ####Scenario
-Scenarios are created in the __whatsnexx__ studio as part of an [ecosystem][e]. They define a small subset of related activities in a campaign. 
+Scenarios are created in the __whatsnexx__ studio as part of an [ecosystem][e]. They define a small subset of related activities in a campaign.   
+__See Also:__ [Action][a], [Event][e], [Ecosystem][e], [Infogate][i]
 
 <a href="https://github.com/whatsnexx/whatsnexx.github.com/wiki/14.-Test-Your-Integration"><< Previous</a>
 
 [a]: #a
 [c]: #c
 [e]: #e
+[i]: #i
 [s]: #s
